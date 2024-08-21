@@ -6,7 +6,7 @@
 ```bash
 ชื่อระบบ - ชื่อโปรเจค: [สิ่งที่กระทำ] Function ที่ถูกกระทำ
 ```
-### ตัวอย่างเช่น 
+****ตัวอย่างเช่น 
 ```bash
 Backend - Gem Cars: [created] Tracking api
 ```
@@ -14,7 +14,7 @@ Backend - Gem Cars: [created] Tracking api
 Backend - Auth: [modified] Register Api to handling user roles
 ```
 ซี่งในบางครั้ง เราอาจจะมีการ Embeded Issues Ticket ลงไปด้วย 
-### ตัวอย่างเช่น 
+****ตัวอย่างเช่น 
 ```bash
 Backend - Auth: [modified] Resolve code scanning alert by sanitizing user input in database queries
 
