@@ -1,7 +1,7 @@
-* การ Fork Branch
+* # การ Fork Branch
 ***
 
-* Commit Messages
+* # Commit Messages
 การ Commit งานทุกครั้ง ให้ตั้งชื่อตาม Pattern ดังต่อไปนี้
 ```bash
 ชื่อระบบ - ชื่อโปรเจค: [สิ่งที่กระทำ] Function ที่ถูกกระทำ
@@ -25,4 +25,4 @@ Issue ID: 15 - https://github.com/jemiezler/PlatformDev-SuperApp/issues/15
 ```
 ***
 
-* การตั้งชื่อ ไฟล์ในงาน, Variables, Folder and ETC.
+* # การตั้งชื่อ ไฟล์ในงาน, Variables, Folder and ETC.
