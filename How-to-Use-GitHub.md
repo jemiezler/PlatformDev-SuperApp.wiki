@@ -1,4 +1,7 @@
-* # การ Fork Branch
+* # การ Fork
+ให้หัวหน้าทีมแต่ละทีม Fork Project เป็นของตัวเอง
+![Screenshot 2567-08-21 at 10 18 44 PM](https://github.com/user-attachments/assets/d1b432a8-14c9-43cf-957f-a27cae113624)
+![Screenshot 2567-08-21 at 10 20 40 PM](https://github.com/user-attachments/assets/9f784c4f-0bed-43a7-a2c6-2ff6a9ecabaa)
 ***
 * # การ ตั้งชื่อ Branch
 `สำหรับแต่ละทีม ให้ตกลงกันในทีมเองว่าจะตั้งชื่อแบบไหน`
