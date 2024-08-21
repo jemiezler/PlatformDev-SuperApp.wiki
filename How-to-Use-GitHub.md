@@ -20,7 +20,7 @@ Backend - Auth: [modified] Resolve code scanning alert by sanitizing user input 
 
 Fixed a vulnerability where a database query was built from user-controlled sources without proper sanitization, leading to potential SQL injection risks. Implemented input sanitization to prevent malicious user inputs from affecting query execution.
 
-Issue ID: 15 - https://github.com/jemiezler/PlatformDev-SuperApp/issues/15
+IssueID: 15 - https://github.com/jemiezler/PlatformDev-SuperApp/issues/15
 
 ```
 ***
