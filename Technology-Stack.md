@@ -1,0 +1,3 @@
+    - Backend: แล้วแต่ทีม
+    - Admin Frontend: Next.js (ใช้ Page เดียวกัน ช่วยกัน Dev)
+    - User Frontend: Expo - React Native 
