@@ -46,4 +46,4 @@ IssueID: 15 - https://github.com/jemiezler/PlatformDev-SuperApp/issues/15
 ***
 
 * # การตั้งชื่อ ไฟล์ในงาน, Variables, Folder and ETC.
-[Click Here](https://youtu.be/LtyOyTN7cLw?si=b14fIb9DDVLZDWfc)
+[กดตรงนี้เลยจ้า🙋🏻‍♂️](https://youtu.be/LtyOyTN7cLw?si=b14fIb9DDVLZDWfc)
