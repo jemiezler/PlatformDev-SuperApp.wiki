@@ -9,5 +9,9 @@ https://youtu.be/4tzmynf93p8?si=KOUftZ4q8n72FK3j
 ```dash
 https://youtu.be/e8-WmjKdfRo?si=WeFKDDeT2i6RZRig
 ```
+Daisy UI สำหรับ UI Framework
+```dash
+https://daisyui.com/docs
+```
 
 # User Frontend: Expo - React Native 
